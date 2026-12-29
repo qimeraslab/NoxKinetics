@@ -30,6 +30,8 @@ I realized I wanted to be able to do more with what I was creating there... so I
 
 You can also bring your own images, GIFs and video loops into NoxKinetics. I wanted people to be able to use whatever they already had lying around, without being limited to the gallery or needing to use motesmith.
 
+If you’re curious about the dots, you can play with Nano-dust and grab the project files on [motesmith’s GitHub page](https://github.com/qimeraslab/motesmith).
+
 ## Pick a download
 
 Open the [latest release](https://github.com/qimeraslab/NoxKinetics/releases/latest) and look under **Assets**. Both editions run on x64 PCs with Windows 11 or Windows 10 22H2.

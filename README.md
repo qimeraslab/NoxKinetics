@@ -22,6 +22,14 @@ The Windows player is free. Thistle comes with it and works offline without an a
   <br><em>Echinacea</em> · <a href="https://noxkinetics.pages.dev/wallpapers/?art=echinacea&amp;edition=desktop">View in the gallery</a>
 </p>
 
+## Why I made this
+
+This is really an extension of a previous project for an animation studio (this thing -> [motesmith](https://motesmith.pages.dev/)).
+
+I realized I wanted to be able to do more with what I was creating there... so I made a live wallpaper app that would work directly with the procedural effects it produces.
+
+You can also bring your own images, GIFs and video loops into NoxKinetics. I wanted people to be able to use whatever they already had lying around, without being limited to the gallery or needing to use motesmith.
+
 ## Pick a download
 
 Open the [latest release](https://github.com/qimeraslab/NoxKinetics/releases/latest) and look under **Assets**. Both editions run on x64 PCs with Windows 11 or Windows 10 22H2.
